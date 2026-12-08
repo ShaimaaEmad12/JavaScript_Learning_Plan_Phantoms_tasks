@@ -39,7 +39,9 @@ for(let i=1; i<=50; i++){
 }
    console.log('\n');
 
-//task 5
+
+
+//task 6
 
 let stars='';
 for(let r=1; r<=10; r++){
