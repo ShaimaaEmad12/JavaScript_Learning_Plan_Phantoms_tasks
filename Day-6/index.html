@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<hed>
+    <title>Cheatsheet</title>
+    <meta charset="UTF-8">
+</hed>
+<body>
+    <h1>Types of variables</h1>
+    <ol>
+    <li>let: بيُستخدم للقيم اللي ممكن تتغير بعدين، ومش بيسمح بإعادة تعريف نفس المتغير في نفس النطاق (block scope)، وده يجنبك أخطاء كثيرة مقارنة بـ var</li>
+    <li>const: بيُستخدم للقيم الثابتة اللي مش المفروض يعاد إسناد قيمة جديدة ليها بنفس الاسم، ولازم يتعطي قيمة وقت تعريفه</li>
+    <li>var: الطريقة الأقدم؛ بتسمح بإعادة التعريف وبتشتغل بنطاق مختلف (function scope أو عام)، وعشان كده بنفضل let و const في الشغل الحديث</li>
+    </ol>
+    <br>
+    <h4>Exemple</h4>
+    <ol>
+        <li>let age=20;</li>
+        <li>const name="ahmed";</li>
+        <li>var x=10;</li>
+    </ol>
+    <br>
+    <h2>Data type</h2>
+    <p><b>Primitive</b></p>
+  <ol>
+    <li>string:text</li>
+    <li>number:integar-float-double</li>
+    <li>boolean:true-false</li>
+    <li>null:nothing</li>
+    <li>undfinde:No existing value</li>
+  </ol>
+   <br>
+   <h2>Comparison</h2>
+   <ul>
+    <li>== (Comparison): Asks "Does a equal b?" (compares value only)</li>
+    <li>Exemple:<br>let x=10;<br>let y=10;<br>console.log(x==y)</li>
+    <li>== values</li>
+    <br>
+    <li>=== (Strict Comparison): Asks  Does a equal b in both value and data type?</li>
+    <li>Exemple<br>console.log(10==='10')</li>
+    <li>=== values and data types</li>
+   </ul>
+   <br>
+   <h2>Conditional operator</h2>
+   <ol>
+     <li>1:if (لو / في حال تحقق الشرط)</li>
+    </ol><br>
+    <ul>
+    <li>*Exemple*</li><br>
+    <li>let num1=5;<br>let num2=10;<br>if(num1>num2){<br>console.log('hello');<br>}</li>
+    </ul><br>
+    <ol>
+      <li>2: else if</li>
+    </ol><br>
+    <ul>
+      <li>*Exemple*</li><br>
+      <li>let role=(prompt('what is your role?'));</li>
+      <li>if (role =='admin'){<br>document.write('update,create,delete');<br>}</li>
+      <li>else if (role =='moderator'){<br>document.write('update,create');<br>} </li>
+      <li>else{<br>document.write('hello user');<br>}</li>
+    </ul><br>
+         <h2>loop</h2>
+         <ol>
+          <li>for loop</li>
+         </ol><br>
+         <ul>
+           <li>*Exemple*</li><br>
+           <li>for (let i =1; i<=1o; i++)<br>{<br>console.log('hello wrold');<br>}</li>
+         </ul><br>
+         <ul>
+          <li>*Exemple*</li><br>
+          <li>for(let i =1o; i>=0; i--)<br>{<br>console.log(i);<br>}</li>
+
+         </ul><br>
+         <ol>
+          <li>while loop</li> 
+         </ol><br>
+         <ul>
+          <li>*Exemple*</li><br>
+          <li>let i =0;<br>while (i < 3)<br>{<br>document.write('hello wrold')<br>i++;<br>}</li>
+         </ul><br>
+         <ol>
+          <li>do while loop</li>
+         </ol><br>
+         <ul>
+          <li>*Exemple*</li><br>
+          <li>let i =0;<br>do{<br>document.write('shahd');<br>i++;<br>} while (i < 3);</li>
+         </ul>
+
+   </body>
+</html>
